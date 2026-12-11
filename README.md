@@ -53,8 +53,7 @@ AeroGuard/
 3. Install the required dependencies:
 
 ```bash
-pip install -r requirements.txt
-```
+python -m pip install -r requirements.txt
 
 4. Start the Streamlit application:
 
