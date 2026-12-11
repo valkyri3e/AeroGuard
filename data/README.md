@@ -1,3 +1,18 @@
-# Data
+# AeroGuard
 
-This folder contains the original datasets, processed datasets, and generated results for FD001, FD002, FD003, and FD004.
+Aircraft Engine Predictive Maintenance and Health Monitoring System using Machine Learning.
+
+## Features
+- Engine Failure Risk Detection
+- Sensor Anomaly Detection
+- Remaining Useful Life Prediction
+- Engine Health Score
+- Simulated Engine Monitoring
+- Predictive Maintenance
+
+## Technologies
+Python, Streamlit, Pandas, NumPy, Scikit-learn.
+
+## Run the application
+pip install -r requirements.txt
+python -m streamlit run app.py
