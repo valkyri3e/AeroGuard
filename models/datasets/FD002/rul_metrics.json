@@ -1,0 +1,10 @@
+{
+    "dataset": "FD002",
+    "MAE": 27.1701,
+    "RMSE": 35.5837,
+    "R2": 0.7075,
+    "training_engines": 208,
+    "testing_engines": 52,
+    "training_rows": 43464,
+    "testing_rows": 10295
+}
