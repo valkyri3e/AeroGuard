@@ -1,0 +1,29 @@
+
+# Python cache files
+__pycache__/
+*.py[cod]
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Jupyter temporary files
+.ipynb_checkpoints/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# IDE settings
+.vscode/
+
+
+# Old duplicate result files at project root
+/engine_health_results.csv
+/engine_risk_predictions.csv
+/predictive_maintenance_results.csv
+/real_time_monitoring_results.csv
+
+# Old backup application
+/app_backup.py
