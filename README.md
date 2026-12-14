@@ -62,7 +62,3 @@ python -m pip install -r requirements.txt
 python -m streamlit run app.py
 ```
 
-## Project Note
-
-AeroGuard is an educational and experimental predictive-maintenance prototype based on historical datasets and simulated monitoring. It is not intended for real-time aircraft operation or safety-critical maintenance decisions.
-python -m streamlit run app.py
